@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 31, 2026 at 07:58 AM
+-- Generation Time: Dec 31, 2026 at 08:15 AM
 -- Server version: 8.4.3
 -- PHP Version: 8.3.37
 
@@ -40,7 +40,7 @@ CREATE TABLE `petugas` (
 --
 
 INSERT INTO `petugas` (`id`, `username`, `password`, `nama_petugas`, `jabatan`) VALUES
-(1, 'admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Rina Pustakawan', 'Koordinator Layanan');
+(1, 'admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Mohandes Faiz', 'Koordinator Layanan');
 
 -- --------------------------------------------------------
 
